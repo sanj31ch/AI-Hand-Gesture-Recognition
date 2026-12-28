@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Hand Gesture Recognition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>AI Hand Gesture Recognition</h1>
+    <p>Real-time hand gesture detection using MediaPipe</p>
+
+    <div class="camera">
+      <video id="webcam" autoplay playsinline muted></video>
+      <canvas id="overlay"></canvas>
+    </div>
+
+    <h2 id="gesture">Waiting for camera...</h2>
+    <p id="status">Allow camera access to begin.</p>
+
+    <button id="start">Start Camera</button>
+    <button id="stop" disabled>Stop Camera</button>
+
+    <section class="gestures">
+      <div>✋<br>Open Hand</div>
+      <div>✊<br>Fist</div>
+      <div>👍<br>Thumbs Up</div>
+      <div>✌️<br>Victory</div>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
